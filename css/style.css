@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  text-decoration: none;
+  list-style: none;
+  color: white;
+   font-family: "Poppins", sans-serif;
+}
+
+.container{
+  max-width: 1200px;
+  margin: auto;
+}
+nav .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+body{
+    background: url(https://img.freepik.com/premium-photo/evil-girl-face-with-red-eyes-fanged-smile-ai-generated-image_1085517-641.jpg?semt=ais_hybrid&w=740)center/cover no-repeat fixed;
+  background-color:black;
+  color:white;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:linear-gradient(
+    rgba(0,0,0,0.9),
+    rgba(0,0,0,0.85),
+    rgba(0,0,0,0.9)
+  );
+  z-index:-1;
+}
+
+header{
+  background:black;
+  color:white;
+  padding: 20px 60px;
+}
+
+.container{
+  width:1200px;
+  margin:auto;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:600;
+}
+
+.m{
+  color:#7B61FF;
+}
+
+.w{
+  color:#FF4FD8;
+}
+
+.G{
+  color:#7B61FF;
+}
+
+.M{
+  color:#7B61FF;
+}
+
+.O{
+  color:#7B61FF;
+}
+
+.N{
+  color:#7B61FF;
+}
+
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-menu{
+  display:flex;
+  gap:30px;
+
+}
+
+.right input{
+  background:#5F5F5F;
+  border: 2px solid #6B6B6B;
+  padding:6px 10px;
+  border-radius:6px;
+  color:white;
+  width: 440px;
+  height: 37px;
+}
+
+.right{
+  display:flex;
+  gap:30px;
+  align-items:center;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero{
+  height:750px;
+  background:url(https://i.pinimg.com/originals/0b/78/f0/0b78f03f4c629ba4ec656d1c60e0cf5f.jpg) center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  padding:0 60px;
+  position:relative;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    to right,
+    rgba(0,0,0,0.9),
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.2)
+  );
+}
+.hero-content{
+  position:relative;
+  max-width:500px;
+}
+
+.anime-type{
+  color:#ff4fd8;
+  margin-bottom:10px;
+}
+
+.hero h1{
+  font-size:60px;
+  font-weight: 600px;
+  margin-bottom:20px;
+}
+
+.hero-desc{
+  color:#bbb;
+  margin-bottom:30px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.watch{
+  background: transparent;
+  border:2px solid;
+  padding:12px 25px;
+  border-radius:25px;
+  color:white;
+}
+
+.watch:hover{
+  background:#ff2ecf;
+   transform:scale(1.05);
+}
+
+.list{
+  background:transparent;
+  border:2px solid #fff;
+  padding:12px 25px;
+  border-radius:25px;
+  color:white;
+}
+
+.list:hover{
+  transform:scale(1.05);
+  background:#ff2ecf
+}
+
+.popular-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom: 50px;
+}
+
+.popular-grid{
+  display:grid;
+  grid-template-columns:repeat(6, 1fr);
+  justify-content: space-between;
+  gap:50px;
+}
+
+.anime-card{
+  position:relative;
+  border-radius:12px;
+  overflow:hidden;
+  max-width: 220px ;
+  cursor: pointer;
+}
+.anime-card:hover{
+    transform: scale(1.05);
+    box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+.anime-card img{
+  width:100%;
+  transition: 0.3s;
+}
+.anime-card:hover img{
+  transform:scale(1.1);
+}
+
+.anime-info{
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:100%;
+  padding:10px;
+
+  background:rgba(0,0,0,0.7);
+
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.number{
+  color:#ff4fd8;
+  font-weight:600;
+}
+
+.airing-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.airing{
+    padding-top: 60px;
+}
+.feature .container{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  justify-content: space-between;
+}
+
+.feature{
+  display:flex;
+  gap:60px;
+  padding:100px 60px;
+  align-items:center;
+}
+.feature-left{
+  flex:1;
+}
+
+.feature-left img{
+  border-radius:15px;
+  height:420px;
+  border-radius:15px;
+}
+
+.feature-right{
+    flex: 1;
+  max-width:500px;
+}
+
+.feature-right h2{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.feature-right h3{
+  color:#ff4fd8;
+  margin-bottom:20px;
+}
+
+.feature-right p{
+  color:#aaa;
+  margin-bottom:30px;
+}
+
+.feature-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.upcoming{
+  padding:100px 60px;
+}
+
+
+.upcoming-header{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:40px;
+}
+
+.upcoming-content{
+  display:flex;
+  gap:40px;
+  align-items:center;
+  justify-content: space-between;
+}
+
+.upcoming-img{
+  border-radius:12px;
+}
+
+.upcoming-info{
+  max-width:500px;
+}
+
+.tags{
+  display:flex;
+  gap:10px;
+  margin:15px 0;
+}
+
+.tags span{
+  border:1px solid #ff4fd8;
+  padding:5px 12px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+.az{
+  padding:80px 60px;
+}
+
+.letters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:20px;
+}
+
+.letters a{
+  border:1px solid #ff4fd8;
+  padding:6px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+footer{
+  padding:80px 60px;
+}
+
+.footer-grid{
+  display:flex;
+  justify-content:space-between;
+}
