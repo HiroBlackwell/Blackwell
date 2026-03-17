@@ -45,7 +45,7 @@ header{
 }
 
 .container{
-  width:1200px;
+  max-width:1200px;
   margin:auto;
 }
 
@@ -103,6 +103,7 @@ nav{
 }
 
 .right{
+  padding-left: 100px;
   display:flex;
   gap:30px;
   align-items:center;
@@ -361,4 +362,8 @@ footer{
 .footer-grid{
   display:flex;
   justify-content:space-between;
+}
+
+@media (max-width: 480px){
+
 }
